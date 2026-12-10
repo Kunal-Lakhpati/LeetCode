@@ -88,6 +88,7 @@ Daily Solving Leetcode untill I land an Internship
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1539-kth-missing-positive-number](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1652-defuse-the-bomb](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1652-defuse-the-bomb) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1920-build-array-from-permutation](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1991-find-the-middle-index-in-array](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -270,6 +271,7 @@ Daily Solving Leetcode untill I land an Internship
 | [0876-middle-of-the-linked-list](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/0881-boats-to-save-people) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -286,6 +288,7 @@ Daily Solving Leetcode untill I land an Internship
 | [0875-koko-eating-bananas](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1539-kth-missing-positive-number](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1539-kth-missing-positive-number) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3477-fruits-into-baskets-ii](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/3477-fruits-into-baskets-ii) |
@@ -445,6 +448,7 @@ Daily Solving Leetcode untill I land an Internship
 | [0856-score-of-parentheses](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1021-remove-outermost-parentheses) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -459,6 +463,7 @@ Daily Solving Leetcode untill I land an Internship
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/0739-daily-temperatures) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 ## Matrix
 |  |
 | ------- |
@@ -488,4 +493,8 @@ Daily Solving Leetcode untill I land an Internship
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Cartesian Tree
+|  |
+| ------- |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/Kunal-Lakhpati/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 <!---LeetCode Topics End-->
